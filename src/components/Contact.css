@@ -1,0 +1,80 @@
+.contact { text-align: center; }
+
+.contact-inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.contact-text {
+  font-size: 1.05rem;
+  color: var(--text2);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+}
+
+.email-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.75rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 2.5rem;
+  transition: all 0.25s;
+}
+
+.email-btn:hover {
+  border-color: var(--accent);
+  background: rgba(124,106,247,0.05);
+}
+
+.copy-badge {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.65rem;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  color: var(--text3);
+  transition: all 0.2s;
+}
+
+.email-btn:hover .copy-badge {
+  background: rgba(124,106,247,0.1);
+  border-color: rgba(124,106,247,0.3);
+  color: var(--accent);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.social-link {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text3);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+}
+
+.social-link:hover {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
